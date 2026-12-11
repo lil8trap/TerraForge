@@ -1,0 +1,9 @@
+build*/
+.DS_Store
+benchmark-local.csv
+benchmark-v2-m4.csv
+benchmark-classic-v2-m4.csv
+
+build/
+.DS_Store
+.vscode/

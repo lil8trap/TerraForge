@@ -1,0 +1,5 @@
+mode,workers,chunks,median_ms,quads,triangles,vertex_bytes,exposed_faces
+face-only,1,81,44.08,54784,109568,11833344,54784
+face-only,5,81,15.58,54784,109568,11833344,54784
+greedy,1,81,39.27,13396,26792,2893536,54784
+greedy,5,81,13.25,13396,26792,2893536,54784
